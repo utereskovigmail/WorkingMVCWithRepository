@@ -1,0 +1,43 @@
+﻿@model List<CategoryItemModel>
+@{
+    //Layout = "_MainLayout"; //не використовувати обгортку Layout
+}
+
+<div class="container">
+    <h1 class="text-center">Categories</h1>
+    <a asp-action="Create" class="btn btn-success">Додати категорію</a>
+    <table class="table">
+        <thead>
+        <tr>
+            <th scope="col">#</th>
+            <th scope="col">Фото</th>
+            <th scope="col">Назва</th>
+            <th scope="col">Delete</th>
+            <th scope="col">Update</th>
+        </tr>
+        </thead>
+        <tbody>
+        @foreach(var category in Model)
+        {
+            <tr>
+                <th scope="row">@category.Id</th>
+                <td>
+                    <img src="/images/@category.Image" width="100"/>
+                </td>
+                <td>@category.Name</td>
+                <td>
+                    <a asp-action="Delete" class="btn btn-danger" asp-route-id="@category.Id">Delete</a>
+                </td>
+                <td>
+                    <a asp-action="Update" class="btn btn-primary" asp-route-id="@category.Id">Update</a>
+                </td>
+            </tr>
+        }
+        </tbody>
+    </table>
+</div>
+
+
+
+
+

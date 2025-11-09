@@ -1,0 +1,37 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+	<PropertyGroup>
+		<TargetFramework>net9.0</TargetFramework>
+		<Nullable>enable</Nullable>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<RootNamespace>WorkingMVC</RootNamespace>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<PackageReference Include="AutoMapper" Version="14.0.0" />
+		<PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="9.0.4">
+			<PrivateAssets>all</PrivateAssets>
+			<IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+		</PackageReference>
+		<PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="9.0.4">
+			<PrivateAssets>all</PrivateAssets>
+			<IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+		</PackageReference>
+		<PackageReference Include="Npgsql.EntityFrameworkCore.PostgreSQL" Version="9.0.4" />
+		<PackageReference Include="SixLabors.ImageSharp" Version="3.1.12" />
+	</ItemGroup>
+
+	<ItemGroup>
+	  <None Include="wwwroot\images\2371a161-4191-44b7-82c4-1d67ea5e22f3.jpg" />
+	  <None Include="wwwroot\images\3428d5bd-5530-4535-9ed2-44571a39ffac.jpg" />
+	  <None Include="wwwroot\images\49b4ea1f-0e0d-415d-b192-9e3f601cc729.jpg" />
+	  <None Include="wwwroot\images\83db6fb0-2b47-4115-a5ae-937c07009969.jpg" />
+	  <None Include="wwwroot\images\961722a1-955e-4488-b655-ce9e0189a8f1.jpg" />
+	  <None Include="wwwroot\images\da1539a2-3e21-40f7-87c1-f3932815cf0f.jpg" />
+	  <None Include="wwwroot\images\nlg1mjkb.w54.webp" />
+	  <None Include="wwwroot\images\r3fbabsd.ee4.webp" />
+	  <None Include="wwwroot\images\tlinc00v.evc.webp" />
+	  <None Include="wwwroot\images\uymxj0ou.zjq.webp" />
+	</ItemGroup>
+
+</Project>
